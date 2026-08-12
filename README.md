@@ -1,3 +1,5 @@
+
+
 # Image Segmentation using [k-means clustering](https://en.wikipedia.org/wiki/K-means_clustering)
 
 The program reads in an image, segments it using K-Means clustering and outputs the segmented image.
@@ -13,7 +15,7 @@ The result is an over-segmented image. With the correct parameters, it can be us
 ![Burma](output/burma-segmented.jpg)
 
 ![Duomo](output/duomo.jpg)
-![Duoma](output/duomo-segmented.jpg)
+![Duomo](output/duomo-segmented.jpg)
 
 ![tunnel](output/tunnel.png)
 ![tunnel](output/tunnel-segmented.png)
